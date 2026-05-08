@@ -1,4 +1,4 @@
 package br.com.guilherme.incidentops_ai.incident;
 
-public class incidentAnalysisResponse {
+public class IncidentAnalysisService {
 }
